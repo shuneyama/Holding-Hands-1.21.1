@@ -1,0 +1,21 @@
+{
+  "key.holdinghands.maozinha": "Dar a Mãozinha",
+  "key.categories.holdinghands": "Holding Hands",
+  "mensagem.holdinghands.maozinha.alguem": "alguém",
+  "mensagem.holdinghands.maozinha.sem_alvo": "§eOlhe para um jogador próximo para estender a mão.",
+  "mensagem.holdinghands.maozinha.alvo_ocupado": "§c%s já está de mãos dadas com alguém.",
+  "mensagem.holdinghands.maozinha.oferta_enviada": "§dVocê estendeu a mão para §f%s§d.",
+  "mensagem.holdinghands.maozinha.oferta_recebida": "§f%s §destendeu a mão para você. Pressione §f%s §dpara segurar. §7(%ss)",
+  "mensagem.holdinghands.maozinha.oferta_cancelada": "§7Você recolheu a mão.",
+  "mensagem.holdinghands.maozinha.oferta_retirada": "§7%s recolheu a mão.",
+  "mensagem.holdinghands.maozinha.oferta_expirou": "§7%s não segurou a sua mão a tempo.",
+  "mensagem.holdinghands.maozinha.oferta_perdida": "§7A mão de %s ficou no ar...",
+  "mensagem.holdinghands.maozinha.aceita_lider": "§f%s §dsegurou a sua mão. Pressione §f%s §dpara soltar.",
+  "mensagem.holdinghands.maozinha.aceita_seguidor": "§dVocê segurou a mão de §f%s§d. Pressione §f%s §dpara soltar.",
+  "mensagem.holdinghands.maozinha.soltou_voce": "§7Você soltou a mão de %s.",
+  "mensagem.holdinghands.maozinha.soltou_outro": "§7%s soltou a sua mão.",
+  "mensagem.holdinghands.maozinha.escapou_distancia": "§7A mão de %s escapou... vocês se afastaram demais.",
+  "mensagem.holdinghands.maozinha.interrompida": "§7O momento com %s foi interrompido.",
+  "mensagem.holdinghands.maozinha.desativada": "§cA mãozinha está desativada neste servidor.",
+  "mensagem.holdinghands.maozinha.teleporte_bloqueado": "§cNão dá para teleportar de mãos dadas."
+}

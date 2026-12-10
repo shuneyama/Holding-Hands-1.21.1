@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.shune.hh.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EntidadePassageiroMaozinhaMixin",
+    "JogadorPassageiroMaozinhaMixin",
+    "EntidadeVivaAnimacaoMaozinhaMixin",
+    "PesoMovimentoMaozinhaMixin",
+    "PerolaDoEnderMaozinhaMixin",
+    "FrutaDoCoroMaozinhaMixin",
+    "QuebraBlocoSeguidorMixin",
+    "InteracaoServidorSeguidorMixin",
+    "ItemEmBlocoSeguidorMixin",
+    "NatacaoSeguidorMixin",
+    "PoseSeguidorMixin"
+  ],
+  "client": [
+    "ModeloJogadorMixin",
+    "InteracaoClienteSeguidorMixin",
+    "RotacaoSeguidorMixin",
+    "TelaInventarioMixin",
+    "InterfaceAvisoMontariaMaozinhaMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.shune.hh.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LiderSemSentarMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

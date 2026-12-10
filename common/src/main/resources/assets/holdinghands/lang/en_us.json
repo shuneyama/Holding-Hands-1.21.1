@@ -1,0 +1,21 @@
+{
+  "key.categories.holdinghands": "Holding Hands",
+  "key.holdinghands.maozinha": "Hold Hands",
+  "mensagem.holdinghands.maozinha.alguem": "someone",
+  "mensagem.holdinghands.maozinha.sem_alvo": "§eLook at a nearby player to reach out your hand.",
+  "mensagem.holdinghands.maozinha.alvo_ocupado": "§c%s is already holding hands with someone.",
+  "mensagem.holdinghands.maozinha.oferta_enviada": "§dYou reached out your hand to §f%s§d.",
+  "mensagem.holdinghands.maozinha.oferta_recebida": "§f%s §dreached out a hand to you. Press §f%s §dto hold it. §7(%ss)",
+  "mensagem.holdinghands.maozinha.oferta_cancelada": "§7You pulled your hand back.",
+  "mensagem.holdinghands.maozinha.oferta_retirada": "§7%s pulled their hand back.",
+  "mensagem.holdinghands.maozinha.oferta_expirou": "§7%s did not take your hand in time.",
+  "mensagem.holdinghands.maozinha.oferta_perdida": "§7%s's hand was left hanging...",
+  "mensagem.holdinghands.maozinha.aceita_lider": "§f%s §dtook your hand. Press §f%s §dto let go.",
+  "mensagem.holdinghands.maozinha.aceita_seguidor": "§dYou took §f%s§d's hand. Press §f%s §dto let go.",
+  "mensagem.holdinghands.maozinha.soltou_voce": "§7You let go of %s's hand.",
+  "mensagem.holdinghands.maozinha.soltou_outro": "§7%s let go of your hand.",
+  "mensagem.holdinghands.maozinha.escapou_distancia": "§7%s's hand slipped away... you drifted too far apart.",
+  "mensagem.holdinghands.maozinha.interrompida": "§7The moment with %s was interrupted.",
+  "mensagem.holdinghands.maozinha.desativada": "§cHolding hands is disabled on this server.",
+  "mensagem.holdinghands.maozinha.teleporte_bloqueado": "§cYou cannot teleport while holding hands."
+}
